@@ -1,0 +1,1 @@
+Get involved! Join us on [IRC - Quakenet - #nbs-irc](irc://irc.quakenet.org/nbs-irc) or here on Github!
