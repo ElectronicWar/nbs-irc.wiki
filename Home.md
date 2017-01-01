@@ -18,7 +18,9 @@
 
 * Click Next and give the shortcut the name `nbs-irc` and hit Finish;
 * Right-click the shortcut and select Properties;
-* Change the Start-in location to `%appdata%\nbs-irc-master` 
+* Change the Start-in location to `%appdata%\nbs-irc-master` and click OK;
 
 ![Imgur](http://i.imgur.com/aFU5SAx.png)
+
+* Launch nbs-irc by double-clicking the shortcut! 
 
