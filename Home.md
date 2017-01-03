@@ -1,3 +1,4 @@
+# Quick overview
 nbs-irc is a collection of scripts for the popular windows IRC client mIRC:
 
 ![Imgur](http://i.imgur.com/PUixYi8.png)
